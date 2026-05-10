@@ -1,0 +1,11 @@
+error_log
+*.log
+*.zip
+complete-backup-cadetacademy
+complete-backup-cadetacademy/
+.well-known/
+node_modules/
+vendor/
+.env
+.DS_Store
+Thumbs.db

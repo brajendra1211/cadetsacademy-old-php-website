@@ -1,0 +1,16 @@
+ *{
+        padding:0;
+        margin:0;
+        
+    }
+        .imgsize{
+            width: 400px;
+            height: 400px;
+            margin : 12px;
+        }
+        @media (max-width: 550px){
+            .imgsize{
+               margin-right: 20px;
+               width: 350px;
+            }
+        }

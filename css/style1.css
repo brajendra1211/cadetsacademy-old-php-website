@@ -1,0 +1,272 @@
+
+        /* Custom Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa; /* Light gray background */
+            color: #333; /* Dark text color */
+        }
+
+        /* Header Styles */
+        .page-header {
+            background-color: rgb(219, 184, 71); /* Primary color */
+            color: #d61a91; /* White text color */
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+        }
+
+        /* NDA Coaching Section Styles */
+        .section-content {
+            padding: 15px;
+            background-color: #fff; /* White background */
+            border-radius: 10px; /* Rounded corners */
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); /* Shadow */
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .section-content {
+                padding: 15px;
+            }
+        }
+
+        /* Flexbox Styles */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .col-lg-8 {
+            flex: 0 0 60%; /* Set width for large screens */
+            max-width: 60%;
+            margin-right: 20px; /* Add margin for spacing */
+        }
+
+        .col-lg-4 {
+            flex: 0 0 30%; /* Set width for large screens */
+            max-width: 30%;
+        }
+
+        /* Image Styles */
+        .img-fluid {
+            max-width: 100%;
+            height:auto;
+            border: 2px solid rgb(83, 42, 42);
+            padding: 5px;
+        }
+        /* Course Detail Styles */
+/* Course Detail Styles with Slower Animation */
+.course-detail {
+    background-color: #fff; /* White background */
+    padding: 30px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); /* Shadow */
+    height: 100%; /* Set height to fill the column */
+    animation-name: slideInRight; /* Animation name */
+    animation-duration: 5s; /* Longer animation duration */
+}
+/* For mobile devices */
+@media (max-width: 768px) {
+    .course-detail {
+        padding: 15px; /* Decrease padding for smaller screens */
+        height: auto; /* Allow height to adjust based on content */
+        animation-duration: 2s; /* Shorter animation duration for smaller screens */
+    }
+}
+
+/* For tablet devices */
+@media (min-width: 768px) and (max-width: 992px) {
+    .course-detail {
+        padding: 20px; /* Adjust padding for tablet screens */
+        height: auto; /* Allow height to adjust based on content */
+        animation-duration: 3s; /* Longer animation duration for tablet screens */
+    }
+}
+
+/* Keyframes for Slower Animation */
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.course-detail h1,
+.course-detail h2,
+.course-detail h3,
+.course-detail p {
+    margin-bottom: 10px; /* Add some space between elements */
+}
+  
+/* Image Styles with Animation */
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+    animation-name: fadeInUp; /* Animation name */
+    animation-duration: 1.5s; /* Animation duration */
+}
+
+/* Keyframes for Image Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    /* Related Course Section Styles */
+section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Distribute items evenly */
+    margin-top: 15px; /* Add margin at the top for spacing */
+}
+
+
+.headding-sec {
+    width: 100%;
+    background-color:rgb(355, 185, 155);
+    height: 100px;
+}
+
+.related-course {
+    display: flex; /* Set display to flex */
+    flex-wrap: wrap; /* Allow items to wrap to the next line if needed */
+    justify-content: space-between; /* Distribute items evenly along the main axis */
+    margin-top: 15px; /* Add margin at the top for spacing */
+}
+
+/* Related Course Item Styles */
+.related-course .col-lg-3 {
+    flex: 0 0 calc(25% - 20px); /* Set width for large screens */
+    max-width: calc(25% - 20px); /* Set max width for large screens */
+    margin-bottom: 20px; /* Add margin at the bottom for spacing */
+}
+
+/* Course Detail Styles */
+.related-course .course-detail {
+    background-color: #fff; /* White background */
+    padding: 5px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1); /* Shadow */
+    height:100%; /* Set height to auto */
+    animation-name: slideInRight; /* Animation name */
+    animation-duration: 4s; /* Longer animation duration */
+}
+
+/* Image Styles */
+.related-course .course-detail img {
+    max-width: 100%; /* Ensure image doesn't exceed container width */
+    height: auto; /* Allow image to scale proportionally */
+}
+
+/* Course Name Styles */
+.related-course .course-detail h4 {
+    color: crimson; /* Red color */
+}
+
+/* Course Duration Styles */
+.related-course .course-detail h5 {
+    color: #007bff; /* Blue color */
+}
+
+/* Course Description Styles */
+.related-course .course-detail p {
+    color: #333; /* Dark text color */
+    margin-bottom: 10px; /* Add space between paragraphs */
+}
+
+/* Course Price Styles */
+.related-course .course-detail h4:last-of-type {
+    color: rgb(248, 5, 5); /* Red color */
+}
+
+/* Related Course Section Header Styles */
+.headding {
+    text-align: center; 
+    justify-content: center;
+    align-items: center;/* Center-align the text */
+    margin-bottom: 30px; /* Add some space below the header */
+    color:blue; /* Dark text color */
+    font-size: 30px; /* Adjust font size */
+    animation-name: slideInRight; /* Animation name */
+    animation-duration: 4s; /* Longer animation duration */
+    margin-left: 45%;
+    margin-top: 20px;
+    font-weight: bolder;
+
+}
+
+/* Keyframes for Text Animation */
+@keyframes slideInDown {
+    from {
+        transform: translateY(-50px); /* Start position */
+        opacity: 0; /* Start opacity */
+    }
+    to {
+        transform: translateY(0); /* End position */
+        opacity: 1; /* End opacity */
+    }
+}
+
+/* For small devices (phones) */
+@media (max-width: 576px) {
+    .headding {
+        font-size: 20px; /* Decrease font size for smaller screens */
+        margin-left: 0; /* Remove left margin */
+        text-align: center; /* Center align text */
+    }
+}
+
+/* For medium and larger devices */
+@media (min-width: 576px) {
+    .headding {
+        font-size: 30px; /* Keep the font size as it is for medium and larger screens */
+        margin-left: 45%; /* Adjust left margin as per your design */
+        text-align: center; /* Center align text */
+    }
+}
+ /* For small devices (phones) */
+@media (max-width: 576px) {
+    .headding {
+        font-size: 20px; /* Decrease font size for smaller screens */
+        margin-left: 0; /* Remove left margin */
+        text-align: center; /* Center align text */
+    }
+} 
+
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .related-course .col-lg-3 {
+        flex: 0 0 calc(50% - 20px); /* Set width for medium screens */
+        max-width: calc(50% - 20px); /* Set max width for medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .related-course .col-lg-3 {
+        flex: 0 0 calc(100% - 20px); /* Set width for small screens */
+        max-width: calc(100% - 20px); /* Set max width for small screens */
+    }
+}
+
+    /* Truncate the content and hide overflow */
+    .course-description.truncated {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+
+  
